@@ -379,7 +379,7 @@ article.thumbnail.deleted a.thm-link::before {
 }
 
 article.thumbnail.unavailable a.thm-link::before {
-  content: "nsfw";
+  content: "hidden";
 }
 
 article.thumbnail.blacklisted {
