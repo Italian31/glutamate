@@ -134,7 +134,7 @@ describe("ThumbnailEngine", () => {
     });
 
     describe("deleted and unavailable posts", () => {
-      it("marks an unavailable post deleted and renders no picture", async () => {
+      it("marks a hidden post unavailable, not deleted, and renders no picture", async () => {
         const { ThumbnailEngine, post } = await load();
         const el = ThumbnailEngine.render(post({ preview_url: "", preview_webp: "" }))![0];
         expect(el.classList.contains("unavailable")).toBe(true);
